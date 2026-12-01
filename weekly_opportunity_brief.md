@@ -1,6 +1,6 @@
 # Weekly Education Research Opportunity Scan
 
-Scanned at: 2026-11-24T00:32:07.434Z
+Scanned at: 2026-12-01T03:23:39.726Z
 
 ## Top Matches
 
